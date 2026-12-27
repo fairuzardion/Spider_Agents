@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Spider Agents</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/windows.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/features.css">
+<main><div id="stage"><canvas id="cv" aria-label="Project map"></canvas><div id="hud"></div><div id="viewer" hidden></div></div><div id="etabs"></div></main>
+<section class="win" id="w-menu" data-title="menu"><nav id="tabs"></nav><aside id="side"></aside></section>
+<section class="win" id="right" data-title="ai-output"><div id="feed" aria-live="polite"></div><div id="now">Ready.</div></section>
+<section class="win" id="w-cmd" data-title="command"><div id="composer"><textarea id="q" rows="2" aria-label="Command" placeholder="Tell the spider what to build. Ctrl+Enter to run"></textarea><select id="agent" aria-label="Role"></select><select id="msel" aria-label="Model"></select><button id="stop">stop</button><button id="go" class="primary">run</button></div></section>
+<section class="win" id="bottom" data-title="console"><div id="btabs"></div><pre id="blog"></pre><input id="term" aria-label="Terminal" placeholder="help"></section>
+<nav id="drawer" aria-label="All commands"><div id="menus"></div></nav>
+<footer id="bar"><button id="burger" aria-label="Menu" aria-expanded="false">☰</button><div id="tasks"></div><button id="newterm">+ terminal</button><button id="sfx"></button><button id="reset">reset layout</button><span id="status">Connecting</span></footer>
+<dialog id="ask"><h3 id="atitle"></h3><pre id="adetail"></pre><button id="yes" class="primary">Approve</button> <button id="no">Reject</button></dialog>
+<dialog id="pal"><input id="find" class="field" placeholder="Search commands" aria-label="Search commands"><div id="cmds"></div></dialog>
+<script src="js/state.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/panels.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/spider.js"></script>
+<script src="js/events.js"></script>
+<script src="js/commands.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/graphview.js"></script>
+<script src="js/render.js"></script>
+<script src="js/workbench.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/history.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/shells.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/collab.js"></script>
+<script src="js/team.js"></script>
+<script src="js/polish.js"></script>
+<script src="js/features.js"></script>

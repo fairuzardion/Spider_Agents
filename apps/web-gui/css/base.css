@@ -1,0 +1,6 @@
+:root{--bg:#0b101b;--panel:#101726;--raise:#1a2336;--line:#233049;--text:#e6ebf5;--dim:#8793ab;--acc:#53e6e0;--bad:#ff5c8a;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100vh;overflow:hidden;background:var(--bg);color:var(--text);font:13px/1.5 "Instrument Sans",system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--raise);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button{cursor:pointer;transition:background .15s,border-color .15s}button:hover{border-color:var(--acc)}:focus-visible{outline:2px solid var(--acc)}
+h3{font-size:13px;margin:14px 0 8px}pre,#blog,#viewer,#term{font:12px/1.6 "JetBrains Mono",monospace}

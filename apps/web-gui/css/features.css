@@ -1,0 +1,13 @@
+dialog.sheet{max-width:440px;max-height:85dvh;overflow:auto}dialog.sheet button{margin:4px 6px 0 0}dialog.sheet .field{width:100%}
+dialog img{display:block;width:220px;max-width:100%;margin:auto}
+.bad{color:var(--bad)}.hits{max-height:40dvh;overflow:auto}
+#adetail{max-height:55dvh}#adetail .add{background:#16452a;color:#a8f5b8}#adetail .del{background:#4a1c24;color:#ffb0b0}
+.quick{display:flex;gap:6px;width:100%;overflow-x:auto}.quick button{white-space:nowrap}
+.toast{position:fixed;z-index:90;top:12px;left:50%;translate:-50% 0;width:max-content;max-width:90vw;padding:8px 14px;background:var(--raise);border:1px solid var(--acc)}
+.progress{position:fixed;z-index:80;left:50%;top:52px;translate:-50% 0;display:flex;gap:10px;align-items:center;width:max-content;max-width:94vw;padding:6px 10px;background:var(--panel);border:1px solid var(--acc)}
+.progress span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.progress progress{width:80px;accent-color:var(--acc)}
+.tools{display:flex;gap:4px}.simple #tasks .pro,.simple #newterm,.simple #reset{display:none}
+#feed,#side,#blog,#viewer,.scroll{font-size:var(--fs,13px)}
+#feed:empty::before{content:"No answers yet. Tap a quick action or type a task.";color:var(--dim)}
+#chatlog:empty::before{content:"No messages yet. Say hi to your team.";color:var(--dim)}
+#changes:empty::before{content:"No changes yet. Edits by you or the agent show up here.";color:var(--dim)}

@@ -1,0 +1,12 @@
+:root{--bg:#04110d;--panel:#071a14;--raise:#0d2a20;--line:#1f5a43;--text:#c9f7dd;--dim:#6fa98c;--acc:#4dffa6;--bad:#ff6b6b;--warn:#ffd166}
+body,button,input,select,textarea,pre,#blog,#viewer,#term,h1,h3{font-family:"JetBrains Mono",ui-monospace,monospace}
+body{display:block;height:100dvh}
+button,input,select,textarea,.card,pre,dialog,.me{border-radius:0}
+button:active{background:var(--acc);color:var(--bg)}
+input,textarea{caret-color:var(--acc)}
+h3::before{content:"# ";color:var(--dim)}
+.me{margin-left:0;background:0;padding:0;color:var(--warn)}.me::before{content:"$ "}
+dialog{border-color:var(--acc)}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+#radial button{position:fixed;z-index:60;translate:-50% -50%;min-width:68px;padding:8px 10px;border-radius:99px;background:var(--panel);color:var(--text);border:1px solid var(--acc);cursor:pointer}
+#radial button:hover,#radial button:focus-visible{background:var(--acc);color:var(--bg)}

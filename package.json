@@ -1,0 +1,25 @@
+{
+  "name": "spider-agents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "tim": "node scripts/tim.mjs",
+    "start": "node packages/local-daemon/src/server.ts",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit && tsc -p apps/web-gui"
+  },
+  "dependencies": {
+    "@types/qrcode": "^1.5.5",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.0",
+    "typescript": "^5.7.0"
+  }
+}

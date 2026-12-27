@@ -1,0 +1,15 @@
+@media (max-width:800px){
+ body{overflow:hidden;padding:0}
+ main{position:fixed;inset:0 0 calc(44px + env(safe-area-inset-bottom));height:auto}
+ .win,.shell{display:none}
+ .win.active:not(.off,.min){display:flex;position:fixed;inset:auto 0 calc(44px + env(safe-area-inset-bottom)) 0!important;width:auto!important;height:62dvh;min-width:0;max-height:none;margin:0;translate:none!important;z-index:50}
+ #w-cmd.active:not(.off,.min){height:auto}
+ .win.active.max:not(.off,.min){height:auto!important;top:0!important}
+ #bar{height:calc(44px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);overflow-x:auto}
+ #bar button{min-height:34px;flex:none}
+ #tasks{overflow:visible;margin:0;flex:none}
+ #status{flex:none}
+ #drawer{bottom:calc(44px + env(safe-area-inset-bottom))}
+ input,textarea,select{font-size:16px!important}
+ .hl pre,.hl textarea,.pane>pre{font-size:16px!important;line-height:22px!important}
+}
